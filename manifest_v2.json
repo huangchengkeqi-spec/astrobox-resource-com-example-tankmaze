@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "com.example.tankmaze",
+    "id": "com.xiaozhukeqi.tankmaze",
     "restype": "quick_app",
     "name": "坦克迷阵",
     "description": "《坦克迷阵》资源简介  @xiaozhukeqi\n在随机生成的迷宫中，驾驶坦克与 AI 对手展开单人对决。墙壁会让炮弹反弹，危险可能来自任何方向；一发命中即可淘汰对手，也要时刻提防自己的炮弹反弹回来。每回合普通弹数量有限，瞄准、走位与出手机会都很重要。\n\n迷宫中会刷新十余种战斗道具，包括散弹、追踪弹、死亡射线、护盾、地雷、传送与红色「死斗」等。拾取不同道具，尝试不同打法：用弹道绕过墙角、寻找掩护、及时躲避来袭炮弹，或借助特殊能力扭转局势。随机迷宫、道具刷新与人机行动让每一回合都各有变化。\n\n游戏采用适配手环屏幕的操作方式：拖动摇杆移动并瞄准，松手发射。赢下回合后继续迎接下一局，累积得分，看看谁能在迷宫中坚持到最后",
@@ -23,7 +23,7 @@
   "downloads": {
     "xmb10p": {
       "version": "2.4.0",
-      "file_name": "downloads/com.example.tankmaze.release.2.4.0.rpk",
+      "file_name": "downloads/com.xiaozhukeqi.tankmaze.release.2.4.0.rpk",
       "versionCode": 17
     }
   },
